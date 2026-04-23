@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meshack Cheboi | Contact</title>
+    <script src="https://unpkg.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav>
+        <div class="logo">Portfolio<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="projects.html">Projects</a></li>
+        </ul>
+    </nav>
+    <section class="contact">
+    <div class="container">
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <p>Have a project in mind or just want to say hi? Feel free to reach out!</p>
+        
+        <div class="contact-grid">
+            <!-- Contact Info Sidebar -->
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>meshackcheboi3@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <p>+254 705 111 596</p>
+                </div>
+            </div>
+
+            <!-- The Form -->
+            <form id="whatsappForm" class="contact-form">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <textarea id="message" placeholder="How can I help you?" rows="6" required></textarea>
+    
+                <button type="button" onclick="sendToWhatsapp()" class="btn-download">Send Message</button>
+            </form>
+
+    </div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>
